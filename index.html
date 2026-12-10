@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AuthKeeper — Authorization desk for small ABA clinics</title>
+  <meta name="description" content="AuthKeeper tracks insurance-approved ABA hours, flags expiring authorizations, and gets re-auth packets ready before care is interrupted. A person approves anything that would go to a payer or a family.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#12312d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="header-bar">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" width="32" height="32" alt="">
+        AuthKeeper
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="index.html#problem">Problem</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="btn btn-primary btn-small" href="app/index.html">Open the live demo</a>
+      </nav>
+    </header>
+  </div>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Authorization desk for independent ABA clinics</p>
+          <h1>See every approved hour before a session is cancelled.</h1>
+          <p class="lede">AuthKeeper watches insurance-approved hours for small clinics, flags authorizations before they expire, and lines up the re-auth packet. Someone on your team still approves anything that would go to a payer or a family.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="app/index.html">Open the live demo</a>
+            <a class="btn btn-secondary" href="#waitlist">Join the waitlist</a>
+          </div>
+          <p class="reassure">The demo uses fictional clients and payers, labeled sample data. It runs in your browser and does not send a packet anywhere.</p>
+        </div>
+        <div class="hero-visual">
+          <p class="visual-caption">Preview of the live demo · fictional clients</p>
+          <div class="hero-frame" aria-hidden="true">
+            <div class="hero-top">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="hero-url">Lumen Path ABA · dashboard</span>
+              <span class="pill">Sample data</span>
+            </div>
+            <div class="hero-kpis">
+              <div><b>14</b><span>Active auths</span></div>
+              <div><b>8</b><span>Expiring in 30 days</span></div>
+              <div><b>5</b><span>At-risk hours</span></div>
+              <div><b>3</b><span>Packets ready</span></div>
+            </div>
+            <div class="hero-row urgent">
+              <span class="avatar">SA</span>
+              <div><strong>Sofia Alvarez</strong><em>Expires in 5 days · packet still missing signatures</em></div>
+            </div>
+            <div class="hero-row">
+              <span class="avatar">HD</span>
+              <div><strong>Harper Diaz</strong><em>On pace to run out 3 weeks early</em></div>
+            </div>
+            <div class="hero-row">
+              <span class="avatar">EN</span>
+              <div><strong>Elias Navarro</strong><em>Will leave 40 hours unused</em></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="problem">
+      <div class="wrap">
+        <p class="eyebrow">The week care falls off the calendar</p>
+        <h2>Small clinics lose hours in the gap between the BCBA and the inbox.</h2>
+        <p class="section-intro">A practice with 5 to 60 clients often has one to three people covering the front office. Authorizations live in spreadsheets, payer portals, and someone’s memory. The child is the one who sits out when that memory fails.</p>
+        <div class="problem-grid">
+          <article class="problem-main">
+            <span class="index">01</span>
+            <h3>The authorization expires on a Tuesday.</h3>
+            <p>Nobody had the end date on a list the payer’s lead time would have respected. Wednesday’s sessions come back denied, and the family hears about it from the scheduler, not from a plan.</p>
+          </article>
+          <div class="stack">
+            <article class="card">
+              <span class="index">02</span>
+              <h3>Hours burn early, or sit unused.</h3>
+              <p>Direct therapy is used up weeks before the end date, or a stack of approved hours is still untouched when the authorization closes.</p>
+            </article>
+            <article class="card">
+              <span class="index">03</span>
+              <h3>Reauth week is a scavenger hunt.</h3>
+              <p>The treatment plan, graphs, assessment scores, and two signatures are in different inboxes. The packet is “almost done” until the day it is late.</p>
+            </article>
+            <article class="card">
+              <span class="index">04</span>
+              <h3>A late packet is a gap in care.</h3>
+              <p>For a child in ABA, a missing reauthorization is cancelled sessions, not a paperwork inconvenience. The clinic needs the file ready before the end date, not after the denial.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="features" style="padding-top:0">
+      <div class="wrap">
+        <p class="eyebrow">What the desk actually does</p>
+        <h2>Built for the person who files the auth.</h2>
+        <p class="section-intro">Not a full clinical record and not a billing system. A single place to see hours, deadlines, and whether the packet is actually complete.</p>
+        <div class="feature-grid">
+          <article class="card">
+            <h3>Utilization with a burn rate</h3>
+            <p>Authorized, scheduled, and used hours sit on one row, with a projection such as “on pace to run out 3 weeks early” or “will leave 40 hours unused.”</p>
+            <div class="mini" aria-hidden="true"><span></span></div>
+          </article>
+          <article class="card">
+            <h3>Lead time, not a surprise</h3>
+            <p>Each fictional payer in the demo has its own submission lead time. Reminders fire from that rule plus a buffer you set, while there is still time to collect signatures.</p>
+          </article>
+          <article class="card">
+            <h3>A checklist that matches the payer</h3>
+            <p>Treatment plan, assessment scores, progress summary, BCBA signature, parent signature, and diagnosis code — with a completeness percent and the missing lines spelled out.</p>
+          </article>
+          <article class="card">
+            <h3>Drafts a person can edit</h3>
+            <p>An on-device template writes a progress summary and a cover letter. It is marked AI draft (demo). A staff member edits it and approves it. Nothing is sent.</p>
+            <span class="tag">AI draft (demo)</span>
+          </article>
+          <article class="card">
+            <h3>A pipeline the office can finish</h3>
+            <p>Not started, collecting docs, ready to submit, submitted, approved, or denied. Move a card when the work moves. The board is for your team, not a portal login.</p>
+          </article>
+          <article class="card">
+            <h3>Reminders in plain language</h3>
+            <p>“Start reauth for M.C. — expires in 28 days, Sunmark Medicaid Plan needs 30 days lead time.” Tasks are for staff. Checking one off stays in this browser.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="how" style="padding-top:0">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Four steps, and a person at the end.</h2>
+        <div class="step-grid">
+          <article class="step"><b>1</b><h3>Put the current auth on the desk</h3><p>Client, payer, service codes (97153, 97155, 97156), hours, and start and end dates.</p></article>
+          <article class="step"><b>2</b><h3>See who needs a human this week</h3><p>The desk projects burn and compares the end date with that payer’s lead time.</p></article>
+          <article class="step"><b>3</b><h3>Finish the checklist and edit the draft</h3><p>Missing items stay visible. The template is a starting point for the BCBA, not a finished clinical note.</p></article>
+          <article class="step"><b>4</b><h3>Approve, then submit your usual way</h3><p>Approval is recorded on the device. Your team still files through the channel you already use.</p></article>
+        </div>
+        <div class="callout">
+          <strong>A human approves the outgoing step.</strong>
+          <p>“AI draft (demo)” means a template in the browser, not a clinician and not a submission. AuthKeeper does not email, fax, or portal-file anything in this demo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="pricing" style="padding-top:0">
+      <div class="wrap">
+        <p class="eyebrow">Pricing</p>
+        <h2>Illustrative prices, not an offer.</h2>
+        <p class="section-intro">These figures show the shape of a lightweight desk for a small independent clinic. They are hypothetical. You cannot buy a plan here, and the demo does not take payment.</p>
+        <div class="price-grid">
+          <article class="price-card">
+            <span class="hypothetical">Illustrative</span>
+            <h3>Starter</h3>
+            <p class="price">$79<span> / month</span></p>
+            <p>For a single office getting the list out of a spreadsheet.</p>
+            <ul>
+              <li>Up to 20 active clients</li>
+              <li>Utilization and expiry dashboard</li>
+              <li>2 staff seats</li>
+            </ul>
+          </article>
+          <article class="price-card featured">
+            <span class="hypothetical">Illustrative</span>
+            <h3>Clinic</h3>
+            <p class="price">$149<span> / month</span></p>
+            <p>The desk most 15- to 45-client practices would actually live in.</p>
+            <ul>
+              <li>Up to 45 active clients</li>
+              <li>Packet checklists and payer rules</li>
+              <li>Template draft letters</li>
+              <li>Reminder queue</li>
+            </ul>
+          </article>
+          <article class="price-card">
+            <span class="hypothetical">Illustrative</span>
+            <h3>Practice</h3>
+            <p class="price">$249<span> / month</span></p>
+            <p>For a clinic nearing the top of the small-practice range.</p>
+            <ul>
+              <li>Up to 60 active clients</li>
+              <li>More staff on one roster</li>
+              <li>Same human-approval rule</li>
+            </ul>
+          </article>
+        </div>
+        <p class="price-note">Hypothetical pricing for discussion only. Not a quote, an invoice, or a live subscription. AuthKeeper is not processing payments in this demo.</p>
+      </div>
+    </section>
+
+    <section class="band" id="faq" style="padding-top:0">
+      <div class="wrap">
+        <p class="eyebrow">FAQ</p>
+        <h2>Straight answers.</h2>
+        <div class="faq">
+          <details class="faq-item">
+            <summary>Does the demo store real patient information?</summary>
+            <p>No. Clients, hours, and payers are fictional and labeled sample data. Please do not type real patient information into the demo. Edits stay in your browser’s local storage.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is AuthKeeper HIPAA compliant?</summary>
+            <p>This demo stores nothing on a server. Waitlist entries and any edits remain in local storage on your device. A production product that handled real protected health information would need a Business Associate Agreement where HIPAA applies, access controls, and hosting built for that data. This demo makes no compliance claim and is not a HIPAA product.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will the draft contact a payer or a family?</summary>
+            <p>No. Drafts are on-device templates marked “AI draft (demo).” A person approves them inside the demo, and that approval is only a local note in the activity log. Nothing is emailed, faxed, or submitted.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Who is it for?</summary>
+            <p>Small independent ABA clinics, about 5 to 60 clients, often with one to three people handling the front office. The BCBA still owns clinical judgment. Large platforms aimed at multi-site providers are a different product.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which service codes are in the demo?</summary>
+            <p>97153 direct therapy, 97155 protocol modification, and 97156 parent training. The desk shows hours. Many payers authorize 15-minute units; the demo notes that conversion and does not create a claim.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What does “Reset sample data” do?</summary>
+            <p>It restores the fictional clients, payer edits, drafts, reminders, and activity log. A waitlist signup on this page is stored separately and is not erased.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="waitlist" style="padding-top:0">
+      <div class="wrap">
+        <div class="waitlist">
+          <p class="eyebrow">Waitlist</p>
+          <h2>Tell us about your clinic.</h2>
+          <p class="section-intro">If a pilot opens, this is how we would know who to contact. In this demo the form is saved in your browser and is not sent anywhere.</p>
+          <form id="waitlist-form" novalidate>
+            <div id="form-errors" class="form-alert" role="alert"></div>
+            <div class="form-grid">
+              <label class="span-2" for="name">Name
+                <input id="name" name="name" autocomplete="name" required>
+                <span class="err" id="name-error"></span>
+              </label>
+              <label for="email">Email
+                <input id="email" name="email" type="email" autocomplete="email" required>
+                <span class="err" id="email-error"></span>
+              </label>
+              <label for="clinic">Clinic name
+                <input id="clinic" name="clinic" autocomplete="organization" required>
+                <span class="err" id="clinic-error"></span>
+              </label>
+              <label for="role">Role
+                <select id="role" name="role" required>
+                  <option value="">Select a role</option>
+                  <option>BCBA / clinical director</option>
+                  <option>Office manager</option>
+                  <option>Authorization specialist</option>
+                  <option>Practice owner</option>
+                  <option>Other</option>
+                </select>
+                <span class="err" id="role-error"></span>
+              </label>
+              <label for="clients">Number of clients
+                <input id="clients" name="clients" type="number" min="1" max="500" inputmode="numeric" required>
+                <span class="err" id="clients-error"></span>
+              </label>
+            </div>
+            <button class="btn btn-primary" type="submit" style="margin-top:8px">Join the waitlist</button>
+          </form>
+          <div id="waitlist-success" class="success" hidden>
+            <h3 id="success-title" tabindex="-1">You're on the waitlist — on this browser.</h3>
+            <p id="success-copy"></p>
+            <dl>
+              <dt>Name</dt><dd id="success-name"></dd>
+              <dt>Email</dt><dd id="success-email"></dd>
+              <dt>Clinic</dt><dd id="success-clinic"></dd>
+              <dt>Role</dt><dd id="success-role"></dd>
+              <dt>Clients</dt><dd id="success-clients"></dd>
+            </dl>
+            <button class="btn btn-secondary" id="waitlist-another" type="button">Use a different name</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>AuthKeeper</strong>
+        <p>Fictional sample data. A human approves anything that would leave the clinic.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="app/index.html">Live demo</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <p>© <span data-year>2026</span> AuthKeeper demo</p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

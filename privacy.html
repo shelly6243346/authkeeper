@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — AuthKeeper</title>
+  <meta name="description" content="Placeholder privacy note for the AuthKeeper demo. The demo stores data in your browser and sends nothing to a server.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#12312d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="header-bar">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" width="32" height="32" alt="">
+        AuthKeeper
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="index.html#problem">Problem</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="btn btn-primary btn-small" href="app/index.html">Open the live demo</a>
+      </nav>
+    </header>
+  </div>
+  <main id="main" class="legal wrap">
+    <p class="eyebrow">Placeholder</p>
+    <h1>Privacy</h1>
+    <p class="lede">This is a plain-language placeholder for the AuthKeeper demo. It is not a finished privacy policy and it is not legal advice.</p>
+    <h2>What this demo is</h2>
+    <p>AuthKeeper here is a set of static files. There is no account, no backend, and no database. The clients and payers in the product demo are fictional and labeled sample data.</p>
+    <h2>What stays on your device</h2>
+    <ul>
+      <li>Waitlist entries from the marketing page are saved in this browser’s local storage under the key <code>authkeeper.waitlist</code>.</li>
+      <li>Edits in the live demo — clinic name, staff, payer rules, checklist marks, drafts, reminders, and the activity log — are saved under <code>authkeeper.demo.v1</code>.</li>
+      <li>Resetting sample data clears the demo key. It does not clear the waitlist.</li>
+      <li>If the browser blocks local storage, the demo keeps changes in memory until the tab closes and says so.</li>
+    </ul>
+    <h2>What the demo does not do</h2>
+    <p>It does not upload form fields, drafts, or sample records to an AuthKeeper server, because there isn’t one in this project. It does not email a payer or a family. Please do not enter real patient information.</p>
+    <h2>Fonts</h2>
+    <p>Pages link to Google Fonts. If your browser can reach that service, it will request the font files. If it cannot, the pages still work with Georgia and a system sans serif. No other external service is required to use the demo.</p>
+    <h2>If a real product ever held clinic records</h2>
+    <p>A production version that stored protected health information would be a different system. Where HIPAA applies, that system would need a Business Associate Agreement, access controls, and hosting chosen for that data. This demo makes no compliance claim and is not that system.</p>
+    <h2>Contact</h2>
+    <p>This placeholder does not offer a monitored inbox. The address hello@authkeeper.example is not a real mailbox.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>AuthKeeper</strong>
+        <p>Fictional sample data. A human approves anything that would leave the clinic.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="app/index.html">Live demo</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <p>© <span data-year>2026</span> AuthKeeper demo</p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
